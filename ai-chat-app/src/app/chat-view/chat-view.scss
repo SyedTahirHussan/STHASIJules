@@ -1,0 +1,124 @@
+.chat-view-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #1e293b;
+    color: #fff;
+}
+
+.chat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #334155;
+}
+
+.chat-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.header-actions button {
+    background: none;
+    border: 1px solid #334155;
+    color: #fff;
+    padding: 5px 10px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.chat-messages {
+    flex-grow: 1;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.message-group {
+    margin-bottom: 20px;
+}
+
+.message {
+    display: flex;
+    align-items: flex-start;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.ai-avatar {
+    background-color: #3b82f6;
+}
+
+.user-avatar {
+    background-color: #f6a83b;
+    margin-left: 15px;
+}
+
+.message-content {
+    background-color: #334155;
+    padding: 15px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+.user-message-group {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.user-message .message-content {
+    background-color: #3b82f6;
+}
+
+.chat-input-container {
+    padding: 20px;
+    border-top: 1px solid #334155;
+}
+
+.chat-input {
+    display: flex;
+    align-items: center;
+    background-color: #334155;
+    border-radius: 5px;
+}
+
+.chat-input textarea {
+    flex-grow: 1;
+    background: none;
+    border: none;
+    color: #fff;
+    padding: 15px;
+    resize: none;
+}
+
+.chat-input textarea:focus {
+    outline: none;
+}
+
+.send-btn {
+    background-color: #3b82f6;
+    border: none;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.disclaimer {
+    font-size: 12px;
+    color: #94a3b8;
+    text-align: center;
+    margin-top: 10px;
+}
